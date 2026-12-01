@@ -75,27 +75,6 @@ export const PROGRAMS = [
     topics: ['HTML', 'CSS', 'JavaScript', 'Responsive Design', 'UI/UX Fundamentals', 'Website Deployment'],
     outcome: 'Design and publish professional websites from scratch.',
   },
-  {
-    title: 'LEGO Robotics',
-    level: 'Beginner',
-    icon: 'robot',
-    topics: ['Robot Design', 'Building Techniques', 'Sensors & Motors', 'Block-Based Programming', 'Problem-Solving Challenges', 'FIRST LEGO League Concepts'],
-    outcome: 'Design, build, and program robots to complete real-world missions.',
-  },
-  {
-    title: 'Public Speaking & Presentation',
-    level: 'All Levels',
-    icon: 'mic',
-    topics: ['Speech Writing', 'Presentation Design', 'Confidence Building', 'Leadership Communication', 'Technical Presentations', 'Audience Engagement'],
-    outcome: 'Communicate ideas effectively, lead discussions, and present projects.',
-  },
-  {
-    title: 'Leadership & Mentorship',
-    level: 'Intermediate to Advanced',
-    icon: 'compass',
-    topics: ['Team Management', 'Workshop Facilitation', 'Event Planning', 'Mentoring Students', 'Community Outreach'],
-    outcome: 'Develop leadership skills while making a positive impact in your community.',
-  },
 ]
 
 
